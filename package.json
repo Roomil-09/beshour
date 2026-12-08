@@ -1,0 +1,10 @@
+{
+  "name": "beshour-site",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/scene.js --bundle --minify --format=iife --outfile=js/scene.bundle.js",
+    "model": "node -e \"const fs=require('fs');fs.writeFileSync('js/model-data.js','window.NONCHUCKS_GLB=\\\"'+fs.readFileSync('models/Nonchucks.glb').toString('base64')+'\\\";')\"",
+    "serve": "npx serve ."
+  },
+  "devDependencies": { "esbuild": "^0.24.0", "three": "0.170.0" }
+}
